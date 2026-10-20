@@ -1,8 +1,11 @@
 # About this Guide
 The goal of the National Weather Service is to provide science-based forecasts and warnings to protect life and property. It makes sure important weather information reaches the broadest possible audience.
-Weather.gov provides information to empower everyone to protect themselves and their communities. To do this, the content on weather.gov must be clear, concise, and easy for all to understand.
+
+beta.weather.gov provides information to empower everyone to protect themselves and their communities. To do this, the content on beta.weather.gov must be clear, concise, and easy for all to understand.
+
 This guide provides instruction for writing in plain language and structuring your content for the web. It also covers common questions on topics like punctuation and capitalization.
-Unless otherwise stated in this guide, weather.gov follows AP Style.
+
+Unless otherwise stated in this guide, beta.weather.gov follows AP Style.
 
 ## Writing for weather.gov
 This section covers basic rules for things like punctuation, capitalization, and numbers. Unless otherwise stated, follow AP Style.
