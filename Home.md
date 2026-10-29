@@ -1,1 +1,1 @@
-Welcome to the weather.gov wiki!
+[The beta.weather.gov team works in the open. ](http://beta.weather.gov/)This wiki collects our development and content policies in one place. These are living documents and will evolve as the project continues.
